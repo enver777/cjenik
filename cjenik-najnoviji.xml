@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-02T00:30:26">
+<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-02T05:54:33">
   <Proizvod>
     <naziv>Adapter za crijevo za kisik</naziv>
     <sifra>1036569</sifra>
@@ -3092,7 +3092,7 @@
     <naziv_posebnog_oblika_prodaje />
     <sidrena_cijena>16.50</sidrena_cijena>
     <barkod>8436533439529</barkod>
-    <dostupnost>dostupno</dostupnost>
+    <dostupnost>nedostupno</dostupnost>
   </Proizvod>
   <Proizvod>
     <naziv>Štaka Tukan - Siva</naziv>
