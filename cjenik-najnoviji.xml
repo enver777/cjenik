@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-14T05:53:03">
+<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-15T05:54:19">
   <Proizvod>
     <naziv>Adapter za crijevo za kisik</naziv>
     <sifra>1036569</sifra>
@@ -206,7 +206,7 @@
     <naziv_posebnog_oblika_prodaje />
     <sidrena_cijena>67.79</sidrena_cijena>
     <barkod />
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </Proizvod>
   <Proizvod>
     <naziv>Creative pulsni oksimetar PC-60B1</naziv>
@@ -2104,7 +2104,7 @@
     <naziv_posebnog_oblika_prodaje />
     <sidrena_cijena>80.00</sidrena_cijena>
     <barkod>619498635122</barkod>
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </Proizvod>
   <Proizvod>
     <naziv>ResMed AirFit N20 nazalna maska za potpomognuto disanje CPAP - M</naziv>
@@ -2130,7 +2130,7 @@
     <naziv_posebnog_oblika_prodaje />
     <sidrena_cijena>80</sidrena_cijena>
     <barkod />
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </Proizvod>
   <Proizvod>
     <naziv>ResMed AirFit N30i i P30i zamjenska kapa</naziv>
