@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-17T05:53:08">
+<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-17T09:17:00">
   <Proizvod>
     <naziv>Adapter za crijevo za kisik</naziv>
     <sifra>1036569</sifra>
@@ -196,8 +196,8 @@
     <dostupnost>dostupno</dostupnost>
   </Proizvod>
   <Proizvod>
-    <naziv>Contour CPAP jastuk</naziv>
-    <sifra>01MT003</sifra>
+    <naziv>Contour CPAP jastuk 2.0</naziv>
+    <sifra>01MT0003</sifra>
     <marka>Contour</marka>
     <jedinica_mjere />
     <cijena_za_jedinicu_mjere />
