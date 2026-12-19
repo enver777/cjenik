@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-18T05:54:29">
+<Cjenik oblikObjekta="webshop" adresaObjekta="Ivane Brlic Mazuranic 25, Zagreb" oznakaObjekta="OXY01" vrijemeSlanja="2026-12-19T05:53:56">
   <Proizvod>
     <naziv>Adapter za crijevo za kisik</naziv>
     <sifra>1036569</sifra>
@@ -2403,7 +2403,7 @@
     <naziv_posebnog_oblika_prodaje />
     <sidrena_cijena>109.00</sidrena_cijena>
     <barkod />
-    <dostupnost>nedostupno</dostupnost>
+    <dostupnost>dostupno</dostupnost>
   </Proizvod>
   <Proizvod>
     <naziv>ResMed AirTouch N30i okvir maske s koljenom - Standard</naziv>
