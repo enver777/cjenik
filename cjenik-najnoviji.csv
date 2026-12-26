@@ -10,6 +10,7 @@ naziv;sifra;marka;neto_kolicina;jedinica_mjere;maloprodajna_cijena;posebni_oblik
 845-S UDLAGA ZA PRST XL;12753;;;;8.00;NE;;;;8.00
 ACHILLOTRAIN, titan, lijeva, vel.3;1101101308073;;;;66.00;NE;;;;66.00
 Adapter za crijevo za kisik;1036569;Salter Labs;;;1.96;NE;;;;1.96
+ANTIDEKUBITALNA ZAŠTITA ZA PETU;829143;;;;55.00;NE;;;;55.00
 Antidekubitalni jastuk za invalidska kolica - 38cm*38cm*6cm;829022.38;Identites;;;69.00;NE;;;3701127716832;69.00
 Antidekubitalni jastuk za invalidska kolica - 41cm*39*6cm;829022.41S;Identites;;;69.00;NE;;;3701127700022;69.00
 Antidekubitalni jastuk za invalidska kolica - 41cm*41cm*6cm;829022.41;Identites;;;69.00;NE;;;3701127716818;69.00
@@ -344,10 +345,10 @@ SKLOPLJIV ŠTAP - CVJET;816069.FL;;;;30.00;NE;;;;30.00
 Skuter Traveler Maxi - Crna;824049NOIR;Identites;;;3199.00;NE;;;3760223836820;3199.00
 Skuter Traveler Maxi - Crvena;824049ROUGE;Identites;;;3199.00;NE;;;3760223836813;3199.00
 Skuter Traveler Plus;824054;Identites;;;1699.00;NE;;;;1699.00
-SomnoSept maramice za čišćenje CPAP maske, 72 kom;01CA0020;Aescubrands;;;15.00;NE;;;;15.00
+SomnoSept maramice za čišćenje CPAP maske, 72 kom;01CA0020;Aescubrands;72;kom;15.00;NE;0.21;;;15.00
 SomnoSept set za čišćenje CPAP opreme - 15 mm;01SE0682;Aescubrands;;;37.00;NE;;;;37.00
 SomnoSept set za čišćenje CPAP opreme - 19 mm;01SE0681;Aescubrands;;;37.00;NE;;;;37.00
-SomnoSept sredstvo za čišćenje CPAP opreme, 400 ml;01CA0001;Aescubrands;;;13.17;NE;;;;13.17
+SomnoSept sredstvo za čišćenje CPAP opreme, 400 ml;01CA0001;Aescubrands;0.4;l;13.17;NE;32.93;;;13.17
 SPORTSKI SA PJENASTOM BAZOM;2729;;;;73.00;NE;;;;73.00
 Sprava za navlačenje čarapa 819175;819175;Identites;;;29.90;NE;;;3760223833003;29.90
 Sprej za hlađenje;802063;Identites;;;7.50;NE;;;8058090008804;7.50
