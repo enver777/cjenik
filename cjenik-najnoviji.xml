@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Cjenik oib="19259843065" vrsta="ROBA" prodajnoMjesto="ZA_SVA_PRODAJNA_MJESTA" vrijemeObjave="2026-12-26T09:09:26">
+<Cjenik oib="19259843065" vrsta="ROBA" prodajnoMjesto="ZA_SVA_PRODAJNA_MJESTA" vrijemeObjave="2026-12-27T05:53:47">
   <Proizvod>
     <naziv>190 - S 5 POJAS ELAST.XL</naziv>
     <sifra>4153</sifra>
@@ -4549,19 +4549,6 @@
     <barkod />
     <ean_barkod>3760223833003</ean_barkod>
     <bazna_cijena>29.90</bazna_cijena>
-  </Proizvod>
-  <Proizvod>
-    <naziv>Sprej za hlađenje</naziv>
-    <sifra>802063</sifra>
-    <marka>Identites</marka>
-    <neto_kolicina />
-    <jedinica_mjere />
-    <maloprodajna_cijena>7.50</maloprodajna_cijena>
-    <posebni_oblik_prodaje>NE</posebni_oblik_prodaje>
-    <cijena_za_jedinicu_mjere />
-    <barkod />
-    <ean_barkod>8058090008804</ean_barkod>
-    <bazna_cijena>7.50</bazna_cijena>
   </Proizvod>
   <Proizvod>
     <naziv>Stepenice za kadu Moorea 812225</naziv>
